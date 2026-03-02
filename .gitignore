@@ -1,4 +1,6 @@
 */__pycache__
+*__init__.py
+*scrapy.cfg
 *.pyc
 *.wav
 *.json
